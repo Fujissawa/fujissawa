@@ -14,3 +14,8 @@ Future Cloud Security Engineer. I'm currently learning networking. I like dogs a
   <a href="https://github.com/Fujissawa/matterhorn-pomodoro"><img src="assets/matterhorn-pomodoro-logo.svg" alt="ポモドーロ" height="45" align="middle" /></a>
   マッターホルンポモドーロ ー Climb the Matterhorn while you study.
 </p>
+
+<p align="left">
+  <a href="https://github.com/Fujissawa/find-and-cast-tv"><img src="assets/nmap-eye.svg" alt="find-and-cast" height="45" align="middle" /></a>
+  Find and cast tv ー Cast videos and images to your TV from the Linux terminal.
+</p>

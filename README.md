@@ -17,12 +17,12 @@ Future Cloud Security Engineer. I'm currently learning networking. I like dogs a
 
 <p align="left">
   <a href="https://github.com/Fujissawa/find-and-cast-tv"><img src="assets/nmap-eye.svg" alt="find-and-cast" height="45" align="middle" /></a>
-  Find and cast tv ー Cast videos and images to your TV from the Linux terminal.
+  find-and-cast-tv ー Cast videos and images to your TV from the Linux terminal.
 </p>
 
 ## Learning
 <p align="left">
   <a href="https://github.com/Fujissawa/aws-cli-commands"><img src="assets/amazon-web-services.svg" alt="aws-cli-commands" width="40" height="45" align="middle" /></a>
-  Follow along and learn essential AWS CLI commands for hosting websites.
+  aws-cli-commands ー Follow along and learn essential AWS CLI commands for hosting websites.
 </p>
 

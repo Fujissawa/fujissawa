@@ -23,6 +23,6 @@ Future Cloud Security Engineer. I'm currently learning networking. I like dogs a
 ## Learning
 <p align="left">
   <a href="https://github.com/Fujissawa/aws-cli-commands"><img src="assets/amazon-web-services.svg" alt="aws-cli-commands" width="40" height="45" align="middle" /></a>
-  Follow along and learn essential AWS CLI commands for hosting websites
+  Follow along and learn essential AWS CLI commands for hosting websites.
 </p>
 
